@@ -1,4 +1,4 @@
-product & full stack engineer, building developer tools and open source software.  
+Product Engineer · Full Stack & AI, building developer tools and open source software.  
 15+ shipped products, 20K+ npm downloads, 190+ GitHub stars.  
 available immediately · open to full time & freelance roles → [abhivarde.in](https://abhivarde.in) 
 
